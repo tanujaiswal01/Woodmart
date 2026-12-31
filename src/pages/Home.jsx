@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import {
   Armchair,
@@ -8,6 +9,7 @@ import {
   Home as HomeIcon,
   Layers,
   MapPin,
+  Menu,
   Mic,
   Package,
   Recycle,
@@ -21,6 +23,7 @@ import {
   Truck,
   User,
   Wrench,
+  X,
 } from 'lucide-react';
 import BottomNav from '../components/BottomNav';
 import WoodMartEmblem from '../components/WoodMartEmblem';
@@ -129,6 +132,7 @@ const TRENDING_PRODUCTS = [
 
 export default function Home() {
   const navigate = useNavigate();
+  const [menuOpen, setMenuOpen] = useState(false);
 
   return (
     <div className="min-h-screen sm:min-h-full bg-white flex flex-col">
@@ -151,14 +155,104 @@ export default function Home() {
           </div>
         </Link>
 
-        <Link
-          to="/buyer"
-          aria-label="Account"
-          className="w-10 h-10 rounded-full bg-[#F7E6C4]/60 text-[#800020] flex items-center justify-center active:scale-95 transition-transform"
-        >
-          <User size={20} />
-        </Link>
+        <div className="flex items-center gap-2">
+          <Link
+            to="/buyer"
+            aria-label="Account"
+            className="w-10 h-10 rounded-full bg-[#F7E6C4]/60 text-[#800020] flex items-center justify-center active:scale-95 transition-transform"
+          >
+            <User size={20} />
+          </Link>
+          <button
+            type="button"
+            onClick={() => setMenuOpen(true)}
+            aria-label="Open menu"
+            className="w-10 h-10 rounded-full bg-[#FAF6EE] border border-[#EADBC0] text-[#1F1A17] flex items-center justify-center active:scale-95 transition-transform"
+          >
+            <Menu size={20} />
+          </button>
+        </div>
       </header>
+
+      {/* Hamburger Menu Drawer */}
+      {menuOpen && (
+        <div className="fixed inset-0 z-50 flex justify-end bg-black/40">
+          <div className="w-72 max-w-[82%] h-full bg-white shadow-2xl flex flex-col p-5">
+            <div className="flex items-center justify-between pb-4 border-b border-[#EFE7D8]">
+              <div className="flex items-center gap-2">
+                <WoodMartEmblem size={32} />
+                <span className="text-[16px] font-extrabold text-[#1F1A17]">
+                  Menu
+                </span>
+              </div>
+              <button
+                type="button"
+                onClick={() => setMenuOpen(false)}
+                aria-label="Close menu"
+                className="w-9 h-9 rounded-full bg-[#FAF6EE] flex items-center justify-center text-[#1F1A17]"
+              >
+                <X size={18} />
+              </button>
+            </div>
+
+            <nav className="mt-4 space-y-2.5 flex-1">
+              {MAIN_ACTIONS.map((item) => {
+                const Icon = item.icon;
+                return (
+                  <Link
+                    key={item.title}
+                    to={item.to}
+                    onClick={() => setMenuOpen(false)}
+                    className="flex items-center justify-between p-3.5 rounded-2xl bg-[#FAF6EE] border border-[#EADBC0] active:scale-[0.98] transition-transform"
+                  >
+                    <div className="flex items-center gap-3">
+                      <div
+                        className={`w-10 h-10 rounded-xl ${item.bg} flex items-center justify-center`}
+                      >
+                        <Icon size={19} className={item.text} />
+                      </div>
+                      <div>
+                        <p className="text-[15px] font-bold text-[#1F1A17]">
+                          {item.title}
+                        </p>
+                        <p className="text-[11.5px] text-[#6B625B]">
+                          {item.subtitle}
+                        </p>
+                      </div>
+                    </div>
+                    <ChevronRight size={17} className="text-[#800020]" />
+                  </Link>
+                );
+              })}
+
+              <Link
+                to="/calculator"
+                onClick={() => setMenuOpen(false)}
+                className="flex items-center justify-between p-3.5 rounded-2xl bg-white border border-[#E8DFD1] active:scale-[0.98] transition-transform"
+              >
+                <div className="flex items-center gap-3">
+                  <div className="w-10 h-10 rounded-xl bg-[#1E7B3A]/10 text-[#1E7B3A] flex items-center justify-center">
+                    <CalcIcon size={19} />
+                  </div>
+                  <div>
+                    <p className="text-[14px] font-bold text-[#1F1A17]">
+                      CFT Calculator
+                    </p>
+                    <p className="text-[11px] text-[#6B625B]">
+                      Timber volume &amp; cost
+                    </p>
+                  </div>
+                </div>
+                <ChevronRight size={17} className="text-[#6B625B]" />
+              </Link>
+            </nav>
+
+            <p className="text-[11px] text-center text-[#8C857D] pt-3 border-t border-[#EFE7D8]">
+              Wood Mart – Timber Marketplace
+            </p>
+          </div>
+        </div>
+      )}
 
       {/* Search Bar */}
       <div className="px-4 pt-4 pb-3">
