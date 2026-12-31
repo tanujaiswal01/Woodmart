@@ -11,7 +11,6 @@ import Search from './pages/Search';
 import Messages from './pages/Messages';
 import ProductDetail from './pages/ProductDetail';
 import ServiceDetail from './pages/ServiceDetail';
-import Calculator from './pages/Calculator';
 import Profile from './pages/Profile';
 
 function App() {
@@ -33,7 +32,6 @@ function App() {
                 <Route path="/messages" element={<Messages />} />
                 <Route path="/product/:id" element={<ProductDetail />} />
                 <Route path="/service/:id" element={<ServiceDetail />} />
-                <Route path="/calculator" element={<Calculator />} />
                 <Route path="/profile" element={<Profile />} />
                 <Route path="*" element={<Navigate to="/home" replace />} />
               </Routes>
