@@ -12,7 +12,7 @@ export default function BottomNav() {
   return (
     <nav
       aria-label="Bottom Navigation"
-      className="fixed bottom-0 left-1/2 -translate-x-1/2 w-full sm:max-w-[390px] bg-white border-t border-[#E8DFD1] z-40 px-2 py-2 shadow-[0_-4px_20px_rgba(0,0,0,0.05)]"
+      className="sticky bottom-0 w-full mt-auto bg-white border-t border-[#E8DFD1] z-40 px-2 py-2 shadow-[0_-4px_20px_rgba(0,0,0,0.05)]"
     >
       <div className="grid grid-cols-4 gap-1">
         {NAV_ITEMS.map(({ to, label, icon: Icon }) => (

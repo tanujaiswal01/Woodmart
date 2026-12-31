@@ -127,7 +127,7 @@ export default function Home() {
   const navigate = useNavigate();
 
   return (
-    <div className="min-h-screen bg-white pb-24">
+    <div className="min-h-screen sm:min-h-full bg-white flex flex-col">
       {/* Header */}
       <header className="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-[#EFE7D8] px-4 py-3 flex items-center justify-between">
         <Link to="/home" className="flex items-center gap-2.5">

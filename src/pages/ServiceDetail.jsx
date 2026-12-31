@@ -23,7 +23,7 @@ export default function ServiceDetail() {
   const [enquirySent, setEnquirySent] = useState(false);
 
   return (
-    <div className="min-h-screen bg-white pb-28">
+    <div className="min-h-screen sm:min-h-full bg-white flex flex-col">
       <header className="sticky top-0 z-30 bg-white border-b border-[#EFE7D8] px-4 py-3 flex items-center gap-3">
         <BackButton />
         <h1 className="text-[16px] font-bold text-[#1F1A17] truncate">
@@ -85,7 +85,7 @@ export default function ServiceDetail() {
       </div>
 
       {/* Bottom Sticky Action */}
-      <div className="fixed bottom-0 left-1/2 -translate-x-1/2 w-full sm:max-w-[390px] bg-white border-t border-[#E8DFD1] px-4 py-3 flex gap-2.5 z-40">
+      <div className="sticky bottom-0 w-full mt-auto bg-white border-t border-[#E8DFD1] px-4 py-3 flex gap-2.5 z-40">
         <a
           href={`tel:${service.phone.replace(/\s+/g, '')}`}
           className="h-12 px-4 rounded-xl bg-[#FAF6EE] border border-[#EADBC0] text-[#1F1A17] font-bold text-[13px] flex items-center justify-center gap-1.5"

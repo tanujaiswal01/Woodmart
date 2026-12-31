@@ -32,7 +32,7 @@ export default function ProductDetail() {
   };
 
   return (
-    <div className="min-h-screen bg-white pb-28">
+    <div className="min-h-screen sm:min-h-full bg-white flex flex-col">
       {/* Top Bar */}
       <header className="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-[#EFE7D8] px-4 py-3 flex items-center justify-between gap-3">
         <div className="flex items-center gap-3 min-w-0">
@@ -139,7 +139,7 @@ export default function ProductDetail() {
       )}
 
       {/* Bottom Action Bar: Get Best Price, WhatsApp, Call Now */}
-      <div className="fixed bottom-0 left-1/2 -translate-x-1/2 w-full sm:max-w-[390px] bg-white border-t border-[#E8DFD1] px-3 py-3 grid grid-cols-3 gap-2 z-40">
+      <div className="sticky bottom-0 w-full mt-auto bg-white border-t border-[#E8DFD1] px-3 py-3 grid grid-cols-3 gap-2 z-40">
         <button
           type="button"
           onClick={() => {

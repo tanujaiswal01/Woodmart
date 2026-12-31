@@ -68,7 +68,6 @@
     border-radius: 36px;
     overflow-y: auto;
     overflow-x: hidden;
-    transform: translateZ(0);
     scrollbar-width: none;
   }
 

@@ -77,7 +77,7 @@ export default function PostRequirement() {
 
   if (submitted) {
     return (
-      <div className="min-h-screen bg-white pb-24">
+      <div className="min-h-screen sm:min-h-full bg-white flex flex-col">
         <header className="px-4 pt-5 pb-3 border-b border-[#EFE7D8] flex items-center justify-between">
           <div className="flex items-center gap-2.5">
             <BackButton onClick={() => setSubmitted(false)} />
@@ -189,7 +189,7 @@ export default function PostRequirement() {
   }
 
   return (
-    <div className="min-h-screen bg-white pb-24 flex flex-col">
+    <div className="min-h-screen sm:min-h-full bg-white flex flex-col">
       {/* Header with Progress */}
       <header className="px-4 pt-4 pb-3 border-b border-[#EFE7D8]">
         <div className="flex items-center justify-between mb-3">

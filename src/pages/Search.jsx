@@ -51,7 +51,7 @@ export default function Search() {
   }, [query]);
 
   return (
-    <div className="min-h-screen bg-white pb-24">
+    <div className="min-h-screen sm:min-h-full bg-white flex flex-col">
       <header className="px-4 pt-4 pb-3 border-b border-[#EFE7D8] flex items-center gap-2.5">
         <BackButton />
 

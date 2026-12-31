@@ -43,7 +43,7 @@ export default function Products() {
   }, [products, selectedCategory, selectedCity]);
 
   return (
-    <div className="min-h-screen bg-white pb-24">
+    <div className="min-h-screen sm:min-h-full bg-white flex flex-col">
       <header className="sticky top-0 z-30 bg-white border-b border-[#EFE7D8] px-4 py-3.5 flex items-center justify-between">
         <div className="flex items-center gap-2.5">
           <BackButton />
