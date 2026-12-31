@@ -10,6 +10,7 @@ export const PRODUCT_CATEGORIES = [
   { name: 'Sawn Wood & Timber', slug: 'sawn-wood' },
   { name: 'Plywood, Boards & Panels', slug: 'plywood' },
   { name: 'Furniture', slug: 'furniture' },
+  { name: 'Veneers & Laminates', slug: 'veneers' },
   { name: 'Wood Waste & Recycling', slug: 'wood-waste' },
 ];
 
@@ -18,6 +19,7 @@ export const SERVICE_CATEGORIES = [
   { name: 'Interior & Woodwork Contractors', slug: 'interior' },
   { name: 'Transport & Logistics', slug: 'transport' },
   { name: 'Builders & Home Projects', slug: 'builders' },
+  { name: 'Kiln Seasoning & Treatment', slug: 'seasoning' },
 ];
 
 export const CITIES = [
@@ -53,7 +55,7 @@ export const MARKET_PRODUCTS = [
   },
   {
     id: 2,
-    name: 'Marine BWP Plywood 18mm',
+    name: '18mm Marine BWP Plywood',
     category: 'plywood',
     categoryLabel: 'Plywood, Boards & Panels',
     price: '₹1,850 / sheet',
@@ -64,7 +66,7 @@ export const MARKET_PRODUCTS = [
     phone: '+91 98112 33209',
     image: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?w=700',
     description:
-      'Boiling waterproof IS:710 grade marine plywood with Gurjan face veneer, termite-resistant and calibrated.',
+      'Boiling waterproof IS:710 grade 18mm marine plywood with Gurjan face veneer, termite-resistant and calibrated.',
     specs: [
       { label: 'Thickness', value: '18 mm' },
       { label: 'Size', value: '8 × 4 ft' },
@@ -74,6 +76,27 @@ export const MARKET_PRODUCTS = [
   },
   {
     id: 3,
+    name: '18mm Commercial MR Plywood',
+    category: 'plywood',
+    categoryLabel: 'Plywood, Boards & Panels',
+    price: '₹1,320 / sheet',
+    city: 'Mumbai',
+    rating: 4.6,
+    reviews: 72,
+    seller: 'WestCoast Ply & Boards',
+    phone: '+91 98204 55120',
+    image: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=700',
+    description:
+      'Moisture-resistant 18mm commercial plywood ideal for wardrobes, office partitions, and modular cabinets.',
+    specs: [
+      { label: 'Thickness', value: '18 mm' },
+      { label: 'Size', value: '8 × 4 ft' },
+      { label: 'Grade', value: 'MR IS:303' },
+      { label: 'Warranty', value: '10 Years' },
+    ],
+  },
+  {
+    id: 4,
     name: 'Solid Oak Dining Table',
     category: 'furniture',
     categoryLabel: 'Furniture',
@@ -94,7 +117,7 @@ export const MARKET_PRODUCTS = [
     ],
   },
   {
-    id: 4,
+    id: 5,
     name: 'Seasoned Sal Wood Logs',
     category: 'sawn-wood',
     categoryLabel: 'Sawn Wood & Timber',
@@ -115,8 +138,29 @@ export const MARKET_PRODUCTS = [
     ],
   },
   {
-    id: 5,
-    name: 'Compressed Wood Sawdust Briquettes',
+    id: 6,
+    name: 'Natural Teak Wood Veneer 4mm',
+    category: 'veneers',
+    categoryLabel: 'Veneers & Laminates',
+    price: '₹1,450 / sheet',
+    city: 'Chennai',
+    rating: 4.7,
+    reviews: 58,
+    seller: 'Southern Veneers & Laminates',
+    phone: '+91 98402 33190',
+    image: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?w=700',
+    description:
+      'Book-matched natural Burma teak decorative veneer on 4mm gurjan ply backing for luxury interiors.',
+    specs: [
+      { label: 'Thickness', value: '4 mm' },
+      { label: 'Size', value: '8 × 4 ft' },
+      { label: 'Grain', value: 'Crown Cut' },
+      { label: 'Finish', value: 'Raw Sanded' },
+    ],
+  },
+  {
+    id: 7,
+    name: 'Compressed Sawdust Briquettes',
     category: 'wood-waste',
     categoryLabel: 'Wood Waste & Recycling',
     price: '₹7,500 / tonne',
@@ -136,7 +180,7 @@ export const MARKET_PRODUCTS = [
     ],
   },
   {
-    id: 6,
+    id: 8,
     name: 'Modern Velvet Armchair',
     category: 'furniture',
     categoryLabel: 'Furniture',
@@ -177,6 +221,22 @@ export const MARKET_SERVICES = [
   },
   {
     id: 2,
+    name: 'Mobile Timber Cutting & Sizing',
+    category: 'logging',
+    categoryLabel: 'Logging & Cutting',
+    provider: 'Konkan Timber Cutters',
+    city: 'Mumbai',
+    price: '₹210 / cft',
+    rating: 4.7,
+    reviews: 61,
+    experience: '11 Years',
+    phone: '+91 98207 41200',
+    image: 'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=700',
+    description:
+      'Portable chainsaw and band-saw crew for farm timber harvesting and site-level log conversion.',
+  },
+  {
+    id: 3,
     name: 'Bespoke Interior & Modular Woodwork',
     category: 'interior',
     categoryLabel: 'Interior & Woodwork Contractors',
@@ -192,7 +252,23 @@ export const MARKET_SERVICES = [
       'Complete turnkey home & office woodwork: kitchens, wardrobes, wall panelling, and custom teak doors.',
   },
   {
-    id: 3,
+    id: 4,
+    name: 'Commercial & Office Carpentry Team',
+    category: 'interior',
+    categoryLabel: 'Interior & Woodwork Contractors',
+    provider: 'Metro Woodcraft Studio',
+    city: 'Delhi',
+    price: '₹1,300 / sq.ft',
+    rating: 4.7,
+    reviews: 73,
+    experience: '9 Years',
+    phone: '+91 98114 55320',
+    image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=700',
+    description:
+      'Experienced carpenter contractors for retail showrooms, acoustic wall panels, and office workstations.',
+  },
+  {
+    id: 5,
     name: 'Pan-India Timber Freight & Logistics',
     category: 'transport',
     categoryLabel: 'Transport & Logistics',
@@ -208,7 +284,23 @@ export const MARKET_SERVICES = [
       'Dedicated 10-wheeler & trailer fleet with e-way bill and forest transit pass support across India.',
   },
   {
-    id: 4,
+    id: 6,
+    name: 'South India Timber & Ply Transport',
+    category: 'transport',
+    categoryLabel: 'Transport & Logistics',
+    provider: 'Kaveri Heavy Logistics',
+    city: 'Chennai',
+    price: '₹38 / km',
+    rating: 4.7,
+    reviews: 52,
+    experience: '10 Years',
+    phone: '+91 98405 11980',
+    image: 'https://images.unsplash.com/photo-1519003722824-194d4455a60c?w=700',
+    description:
+      'Moisture-protected tarpaulin trucks for plywood bundles, sawn timber, and finished furniture.',
+  },
+  {
+    id: 7,
     name: 'Timber Frame & Villa Construction',
     category: 'builders',
     categoryLabel: 'Builders & Home Projects',
@@ -222,6 +314,22 @@ export const MARKET_SERVICES = [
     image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=700',
     description:
       'Architectural wooden pergolas, cottages, decking, and structural roofing by certified civil & wood engineers.',
+  },
+  {
+    id: 8,
+    name: 'Solar Kiln Seasoning & Anti-Termite',
+    category: 'seasoning',
+    categoryLabel: 'Kiln Seasoning & Treatment',
+    provider: 'WoodCare Treatment Plant',
+    city: 'Bangalore',
+    price: '₹140 / cft',
+    rating: 4.8,
+    reviews: 44,
+    experience: '15 Years',
+    phone: '+91 99008 77612',
+    image: 'https://images.unsplash.com/photo-1504148455328-c376907d081c?w=700',
+    description:
+      'IS:1141 kiln drying to 10% moisture plus vacuum-pressure boron treatment against borers and termites.',
   },
 ];
 

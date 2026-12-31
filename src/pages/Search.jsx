@@ -3,52 +3,57 @@ import { Link } from 'react-router-dom';
 import { Mic, Search as SearchIcon, X } from 'lucide-react';
 import BackButton from '../components/BackButton';
 import BottomNav from '../components/BottomNav';
-import { MARKET_PRODUCTS, MARKET_SERVICES } from '../data/marketplace';
+import { useApp } from '../context/AppContext';
 
 const QUICK_TAGS = [
-  'Burma Teak',
   '18mm Plywood',
+  'Burma Teak',
   'Sawmill Cutting',
   'Timber Transport',
   'Dining Table',
-  'Sawdust Briquettes',
+  'Kiln Seasoning',
 ];
 
 export default function Search() {
+  const { products, services } = useApp();
   const [query, setQuery] = useState('');
   const [micNotice, setMicNotice] = useState(false);
 
   const suggestions = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    if (!q) return [];
-    const prodMatches = MARKET_PRODUCTS.filter(
-      (p) =>
-        p.name.toLowerCase().includes(q) ||
-        p.categoryLabel.toLowerCase().includes(q) ||
-        p.city.toLowerCase().includes(q)
-    ).map((p) => ({
-      key: `p-${p.id}`,
-      title: p.name,
-      sub: `${p.price} • ${p.city}`,
-      to: `/product/${p.id}`,
-      badge: 'Product',
-    }));
+    const words = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    if (words.length === 0) return [];
 
-    const srvMatches = MARKET_SERVICES.filter(
-      (s) =>
-        s.name.toLowerCase().includes(q) ||
-        s.categoryLabel.toLowerCase().includes(q) ||
-        s.city.toLowerCase().includes(q)
-    ).map((s) => ({
-      key: `s-${s.id}`,
-      title: s.name,
-      sub: `${s.provider} • ${s.city}`,
-      to: `/service/${s.id}`,
-      badge: 'Service',
-    }));
+    const matchesAll = (text) => {
+      const hay = text.toLowerCase();
+      return words.every((w) => hay.includes(w));
+    };
+
+    const prodMatches = products
+      .filter((p) =>
+        matchesAll(`${p.name} ${p.categoryLabel} ${p.city} ${p.seller}`)
+      )
+      .map((p) => ({
+        key: `p-${p.id}`,
+        title: p.name,
+        sub: `${p.price} • ${p.city}`,
+        to: `/product/${p.id}`,
+        badge: 'Product',
+      }));
+
+    const srvMatches = services
+      .filter((s) =>
+        matchesAll(`${s.name} ${s.categoryLabel} ${s.city} ${s.provider}`)
+      )
+      .map((s) => ({
+        key: `s-${s.id}`,
+        title: s.name,
+        sub: `${s.provider} • ${s.city}`,
+        to: `/service/${s.id}`,
+        badge: 'Service',
+      }));
 
     return [...prodMatches, ...srvMatches];
-  }, [query]);
+  }, [products, services, query]);
 
   return (
     <div className="min-h-screen sm:min-h-full bg-white flex flex-col">

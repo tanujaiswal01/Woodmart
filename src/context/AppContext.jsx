@@ -7,7 +7,7 @@ import {
 } from '../data/marketplace';
 
 const AppContext = createContext(null);
-const STORAGE_KEY = 'woodmart_demo_v1';
+const STORAGE_KEY = 'woodmart_demo_v2';
 
 const DEFAULT_REQUIREMENTS = [
   {

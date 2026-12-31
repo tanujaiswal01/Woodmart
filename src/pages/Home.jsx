@@ -13,8 +13,10 @@ import {
   Recycle,
   Search,
   ShoppingBag,
+  Sparkles,
   Star,
   Store,
+  Thermometer,
   Trees,
   Truck,
   User,
@@ -70,14 +72,16 @@ const PRODUCT_CATEGORIES = [
   { name: 'Sawn Wood & Timber', slug: 'sawn-wood', icon: Trees },
   { name: 'Plywood, Boards & Panels', slug: 'plywood', icon: Layers },
   { name: 'Furniture', slug: 'furniture', icon: Armchair },
+  { name: 'Veneers & Laminates', slug: 'veneers', icon: Sparkles },
   { name: 'Wood Waste & Recycling', slug: 'wood-waste', icon: Recycle },
 ];
 
 const SERVICE_CATEGORIES = [
   { name: 'Logging & Cutting', slug: 'logging', icon: Axe },
-  { name: 'Interior & Woodwork Contractors', slug: 'interior', icon: Hammer },
+  { name: 'Interior & Woodwork', slug: 'interior', icon: Hammer },
   { name: 'Transport & Logistics', slug: 'transport', icon: Truck },
-  { name: 'Builders & Home Projects', slug: 'builders', icon: HomeIcon },
+  { name: 'Builders & Projects', slug: 'builders', icon: HomeIcon },
+  { name: 'Kiln Seasoning', slug: 'seasoning', icon: Thermometer },
 ];
 
 const TRENDING_PRODUCTS = [

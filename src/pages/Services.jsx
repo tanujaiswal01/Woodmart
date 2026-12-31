@@ -107,8 +107,20 @@ export default function Services() {
       {/* Provider List */}
       <div className="px-4 space-y-3">
         {filtered.length === 0 ? (
-          <div className="py-16 text-center text-[14px] text-[#6B625B]">
-            No service providers found for this filter.
+          <div className="py-14 text-center space-y-3">
+            <p className="text-[14px] text-[#6B625B]">
+              No providers in {selectedCity} for this category.
+            </p>
+            <button
+              type="button"
+              onClick={() => {
+                handleCategory('all');
+                setSelectedCity('All Cities');
+              }}
+              className="px-4 py-2 rounded-full bg-[#1E7B3A] text-white text-[12.5px] font-bold"
+            >
+              Show All Services
+            </button>
           </div>
         ) : (
           filtered.map((srv) => (
