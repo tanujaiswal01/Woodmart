@@ -1,0 +1,253 @@
+export const USER_TYPES = [
+  'Tree Owners & Farmers',
+  'Wood Sellers & Buyers',
+  'Mills & Manufacturers',
+  'Traders & Wholesalers',
+  'Furniture Manufacturers & Sellers',
+];
+
+export const PRODUCT_CATEGORIES = [
+  { name: 'Sawn Wood & Timber', slug: 'sawn-wood' },
+  { name: 'Plywood, Boards & Panels', slug: 'plywood' },
+  { name: 'Furniture', slug: 'furniture' },
+  { name: 'Wood Waste & Recycling', slug: 'wood-waste' },
+];
+
+export const SERVICE_CATEGORIES = [
+  { name: 'Logging & Cutting', slug: 'logging' },
+  { name: 'Interior & Woodwork Contractors', slug: 'interior' },
+  { name: 'Transport & Logistics', slug: 'transport' },
+  { name: 'Builders & Home Projects', slug: 'builders' },
+];
+
+export const CITIES = [
+  'All Cities',
+  'Mumbai',
+  'Delhi',
+  'Bangalore',
+  'Nagpur',
+  'Chennai',
+];
+
+export const MARKET_PRODUCTS = [
+  {
+    id: 1,
+    name: 'Burma Teak Sawn Timber',
+    category: 'sawn-wood',
+    categoryLabel: 'Sawn Wood & Timber',
+    price: '₹2,650 / cft',
+    city: 'Mumbai',
+    rating: 4.8,
+    reviews: 128,
+    seller: 'Mahalaxmi Timber Mart',
+    phone: '+91 98201 44510',
+    image: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=700',
+    description:
+      'Kiln-seasoned A-grade Burma teak sawn timber, ideal for luxury doors, window frames, and bespoke furniture.',
+    specs: [
+      { label: 'Wood Type', value: 'Burma Teak' },
+      { label: 'Grade', value: 'A-Grade' },
+      { label: 'Moisture', value: '10–12%' },
+      { label: 'Length', value: '6ft – 12ft' },
+    ],
+  },
+  {
+    id: 2,
+    name: 'Marine BWP Plywood 18mm',
+    category: 'plywood',
+    categoryLabel: 'Plywood, Boards & Panels',
+    price: '₹1,850 / sheet',
+    city: 'Delhi',
+    rating: 4.7,
+    reviews: 94,
+    seller: 'GreenPly Depot Delhi',
+    phone: '+91 98112 33209',
+    image: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?w=700',
+    description:
+      'Boiling waterproof IS:710 grade marine plywood with Gurjan face veneer, termite-resistant and calibrated.',
+    specs: [
+      { label: 'Thickness', value: '18 mm' },
+      { label: 'Size', value: '8 × 4 ft' },
+      { label: 'Grade', value: 'BWP IS:710' },
+      { label: 'Core', value: '100% Hardwood' },
+    ],
+  },
+  {
+    id: 3,
+    name: 'Solid Oak Dining Table',
+    category: 'furniture',
+    categoryLabel: 'Furniture',
+    price: '₹35,000 / unit',
+    city: 'Bangalore',
+    rating: 4.9,
+    reviews: 67,
+    seller: 'Artisan Woodworks',
+    phone: '+91 99001 77421',
+    image: 'https://images.unsplash.com/photo-1617806118233-18e1de247200?w=700',
+    description:
+      '6-seater solid white oak dining table with chamfered edges and natural matte oil finish.',
+    specs: [
+      { label: 'Material', value: 'White Oak' },
+      { label: 'Dimensions', value: '180 × 90 cm' },
+      { label: 'Finish', value: 'Matte Oil' },
+      { label: 'Warranty', value: '5 Years' },
+    ],
+  },
+  {
+    id: 4,
+    name: 'Seasoned Sal Wood Logs',
+    category: 'sawn-wood',
+    categoryLabel: 'Sawn Wood & Timber',
+    price: '₹3,100 / cft',
+    city: 'Nagpur',
+    rating: 4.6,
+    reviews: 76,
+    seller: 'Central India Timber',
+    phone: '+91 94221 55890',
+    image: 'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=700',
+    description:
+      'High-density seasoned Sal wood logs suited for structural beams, railway sleepers, and heavy framing.',
+    specs: [
+      { label: 'Wood Type', value: 'Sal Wood' },
+      { label: 'Density', value: '880 kg/m³' },
+      { label: 'Origin', value: 'Madhya Pradesh' },
+      { label: 'Certification', value: 'Transit Pass' },
+    ],
+  },
+  {
+    id: 5,
+    name: 'Compressed Wood Sawdust Briquettes',
+    category: 'wood-waste',
+    categoryLabel: 'Wood Waste & Recycling',
+    price: '₹7,500 / tonne',
+    city: 'Chennai',
+    rating: 4.5,
+    reviews: 41,
+    seller: 'EcoTimber Recycling',
+    phone: '+91 98401 66123',
+    image: 'https://images.unsplash.com/photo-1594620302200-9a762244a156?w=700',
+    description:
+      'High-calorific 90mm biomass sawdust briquettes with low ash content for industrial boilers and kilns.',
+    specs: [
+      { label: 'Diameter', value: '90 mm' },
+      { label: 'Calorific', value: '4,200 kcal/kg' },
+      { label: 'Moisture', value: '< 8%' },
+      { label: 'Packaging', value: '50 kg Bags' },
+    ],
+  },
+  {
+    id: 6,
+    name: 'Modern Velvet Armchair',
+    category: 'furniture',
+    categoryLabel: 'Furniture',
+    price: '₹18,000 / unit',
+    city: 'Mumbai',
+    rating: 4.8,
+    reviews: 54,
+    seller: 'Atelier Furniture Co.',
+    phone: '+91 98209 11234',
+    image: 'https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=700',
+    description:
+      'Handcrafted beechwood frame armchair upholstered in plush cotton velvet.',
+    specs: [
+      { label: 'Frame', value: 'Beechwood' },
+      { label: 'Fabric', value: 'Cotton Velvet' },
+      { label: 'Dimensions', value: '78 × 82 cm' },
+      { label: 'Lead Time', value: '5 Days' },
+    ],
+  },
+];
+
+export const MARKET_SERVICES = [
+  {
+    id: 1,
+    name: 'Precision Sawmill & Log Cutting',
+    category: 'logging',
+    categoryLabel: 'Logging & Cutting',
+    provider: 'Sahyadri Sawmill Works',
+    city: 'Nagpur',
+    price: '₹180 / cft',
+    rating: 4.8,
+    reviews: 82,
+    experience: '18 Years',
+    phone: '+91 94220 88101',
+    image: 'https://images.unsplash.com/photo-1504148455328-c376907d081c?w=700',
+    description:
+      'On-site tree felling, band-saw ripping, and custom timber sizing with automated thickness planing.',
+  },
+  {
+    id: 2,
+    name: 'Bespoke Interior & Modular Woodwork',
+    category: 'interior',
+    categoryLabel: 'Interior & Woodwork Contractors',
+    provider: 'Vishwakarma Interior Guild',
+    city: 'Mumbai',
+    price: '₹1,450 / sq.ft',
+    rating: 4.9,
+    reviews: 115,
+    experience: '14 Years',
+    phone: '+91 98205 71900',
+    image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=700',
+    description:
+      'Complete turnkey home & office woodwork: kitchens, wardrobes, wall panelling, and custom teak doors.',
+  },
+  {
+    id: 3,
+    name: 'Pan-India Timber Freight & Logistics',
+    category: 'transport',
+    categoryLabel: 'Transport & Logistics',
+    provider: 'Highway Timber Carriers',
+    city: 'Delhi',
+    price: '₹42 / km',
+    rating: 4.6,
+    reviews: 64,
+    experience: '12 Years',
+    phone: '+91 98110 90455',
+    image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=700',
+    description:
+      'Dedicated 10-wheeler & trailer fleet with e-way bill and forest transit pass support across India.',
+  },
+  {
+    id: 4,
+    name: 'Timber Frame & Villa Construction',
+    category: 'builders',
+    categoryLabel: 'Builders & Home Projects',
+    provider: 'Deccan Timber Builders',
+    city: 'Bangalore',
+    price: 'Custom Quote',
+    rating: 4.7,
+    reviews: 49,
+    experience: '10 Years',
+    phone: '+91 99004 22318',
+    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=700',
+    description:
+      'Architectural wooden pergolas, cottages, decking, and structural roofing by certified civil & wood engineers.',
+  },
+];
+
+export const SAMPLE_QUOTES = [
+  {
+    id: 1,
+    seller: 'Mahalaxmi Timber Mart',
+    city: 'Mumbai',
+    price: '₹2,550 / cft',
+    rating: 4.8,
+    delivery: '3–4 Days',
+  },
+  {
+    id: 2,
+    seller: 'Central India Timber',
+    city: 'Nagpur',
+    price: '₹2,420 / cft',
+    rating: 4.6,
+    delivery: '5 Days',
+  },
+  {
+    id: 3,
+    seller: 'Royal Teak Traders',
+    city: 'Pune',
+    price: '₹2,600 / cft',
+    rating: 4.9,
+    delivery: '2–3 Days',
+  },
+];
